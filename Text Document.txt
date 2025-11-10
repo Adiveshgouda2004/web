@@ -1,0 +1,168 @@
+hello fire
+Java
+====
+- Java is a high level programming language.
+- java is used in server side.
+- server side languages are used to write business logics and to connect frontend and database.
+
+
+java structure of java :-
+-------------------------
+class ClassName
+{
+    public static void main(String[] args)
+    {
+        // logics
+    }
+}
+
+- filname "FileName.java"
+
+JDK - Java development kit
+- JDK is a platform where we can write and run the java code.
+
+- to run the java code 
+
+step-1 :-   javac FileName.java
+
+step-2 :- java FileName
+
+
+variables:-
+-----------
+- variables are memory blocks/containers to store data .
+
+syntax:-    int a = 10;
+
+            int - data type 
+            a   - variable as well as identifier
+            10  - data / value
+
+rules :-
+--------
+1. cannot start with number .
+    int 2num = 10; // error 
+
+2. it should start with alphabets or special charcters like $ and _ . 
+    int num =20;
+    int $num = 20;
+    int _num = 20;
+
+    int #num =20; //error
+
+
+data types :-
+-------------
+- what type of data we are storing in variables.
+
+
+1.primitive data type 
+----------------------
+- they can store only one value at time.
+ex:-  int a = 10 , 20 ;//error
+1.byte  :- stores negative & positive values 
+            range -128 to +128
+2.short  :-stores negative & positive values 
+3.int    :- stores negative & positive values 
+4.long    :- stores negative & positive values 
+5.float   :- used to store decimal values(7 digits)
+6.double  :- used to store decimal values (16digits)
+7.char   :- alphabets or special characetrs or digits which is enclosed within single quotes
+8.boolean 
+
+
+2.non-primitive data type 
+---------------------------
+- multiple values
+
+String
+
+conditional statements 
+-----------------------
+- decision making statements are called as conditional statements.
+ 1. if 
+ 2. if else
+ 3. if else if ladder 
+ 4. switch 
+ 5. nested if
+
+1. if :-
+---------
+- if is a block which works only with true condition.
+
+
+- if else if ladder 
+
+if(condition1){}
+else if(cond2){}
+else if(cond3){}
+------
+else{}
+
+90 and 100 - A 
+
+70 - 89 - B 
+
+50 - 69 - C 
+
+35 - 49 - Pass 
+
+34 - Fail
+
+
+switch:-
+---------
+
+
+switch(key/variable)
+{
+    case 1:
+    //statements 
+    break;
+
+    case 2:
+    //statements 
+    break;
+
+    default :
+    //statements 
+    break;
+}
+
+
+looping statements
+------------------
+- looping statements are used to iterate the set of codes again and again.
+
+1.for loop 
+2.while loop 
+3.do-while loop 
+4.nested loop
+
+1.for loop :-
+--------------
+-when we know the exact iteration count we use for loop.
+-minimum iteration count of for loop is 0
+
+syntax:-   for(int intitialization ; condition ; updation)
+            {
+                //statements
+            }
+
+2. while loop:-
+---------------
+- when we dont jnow the exact iteration count.
+-minimum iteration count of while loop is 0
+
+syntax:-   while(condition)
+            {
+                //statements 
+            }
+
+
+3.do-while loop 
+-----------------
+- minimum iteration count of do-while loop is 1. 
+do{
+    //statement 
+}while(conditions)
